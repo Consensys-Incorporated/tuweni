@@ -285,7 +285,6 @@ final class ConcatenatedBytes extends AbstractBytes {
 
   @Override
   public int hashCode() {
-    // Not cached, as the wrapped values may be mutable
     return computeHashcode();
   }
 }
